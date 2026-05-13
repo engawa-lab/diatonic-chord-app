@@ -28,22 +28,22 @@ body {
 .app-container {
     width: 100%;
     max-width: 600px;
-    padding: 10px;
+    padding: 20px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 24px;
 }
 
 header {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 20px;
     align-items: center;
-    padding-top: 5px;
+    padding-top: 10px;
 }
 
 h1 {
-    font-size: 22px;
+    font-size: 28px;
     font-weight: 800;
     background: linear-gradient(135deg, #38bdf8, #818cf8);
     -webkit-background-clip: text;
@@ -54,11 +54,11 @@ h1 {
 .controls {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 16px;
     width: 100%;
     background: var(--surface-color);
-    padding: 12px;
-    border-radius: 16px;
+    padding: 20px;
+    border-radius: 20px;
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     border: 1px solid var(--glass-border);
@@ -74,11 +74,11 @@ select {
     appearance: none;
     background: rgba(15, 23, 42, 0.8);
     color: var(--primary-color);
-    font-size: 20px;
+    font-size: 24px;
     font-weight: 600;
     font-family: 'Outfit', sans-serif;
-    padding: 10px 14px;
-    border-radius: 10px;
+    padding: 16px 20px;
+    border-radius: 12px;
     border: 1px solid var(--glass-border);
     outline: none;
     text-align: center;
@@ -106,8 +106,8 @@ select {
 .switch {
     position: relative;
     display: inline-block;
-    width: 50px;
-    height: 28px;
+    width: 60px;
+    height: 34px;
 }
 
 .switch input {
@@ -130,8 +130,8 @@ select {
 .slider:before {
     position: absolute;
     content: "";
-    height: 20px;
-    width: 20px;
+    height: 26px;
+    width: 26px;
     left: 4px;
     bottom: 4px;
     background-color: white;
@@ -147,7 +147,7 @@ input:focus + .slider {
 }
 
 input:checked + .slider:before {
-    transform: translateX(22px);
+    transform: translateX(26px);
 }
 
 .slider.round {
@@ -161,22 +161,22 @@ input:checked + .slider:before {
 /* コード一覧 */
 .chords-grid {
     display: grid;
-    /* iPhone幅で3列になるように設定 */
-    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-    gap: 8px;
-    padding-bottom: 20px;
+    /* 縦並びまたは2列を想定 */
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+    padding-bottom: 40px;
 }
 
 .chord-card {
     background: var(--surface-color);
     border: 1px solid var(--glass-border);
-    border-radius: 16px;
-    padding: 16px 8px;
+    border-radius: 20px;
+    padding: 24px 16px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 4px;
+    gap: 8px;
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     transition: transform 0.2s, background 0.3s;
@@ -189,13 +189,13 @@ input:checked + .slider:before {
 }
 
 .chord-degree {
-    font-size: 14px;
+    font-size: 18px;
     font-weight: 600;
     color: var(--text-muted);
 }
 
 .chord-name {
-    font-size: 30px; /* 3列でも収まるギリギリのサイズ */
+    font-size: 44px; /* なるべく大きな文字（少し拡大） */
     font-weight: 800;
     color: #facc15; /* 視認性の高い鮮やかなイエロー */
     text-shadow: 0 4px 8px rgba(0, 0, 0, 0.8); /* 影を濃くしてコントラストを強調 */
