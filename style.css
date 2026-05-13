@@ -28,18 +28,18 @@ body {
 .app-container {
     width: 100%;
     max-width: 600px;
-    padding: 20px;
+    padding: 18px 20px; /* 縦方向を90%に */
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 21px; /* 24px * 0.9 */
 }
 
 header {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 18px; /* 20px * 0.9 */
     align-items: center;
-    padding-top: 10px;
+    padding-top: 9px; /* 10px * 0.9 */
 }
 
 h1 {
@@ -54,10 +54,10 @@ h1 {
 .controls {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 14px; /* 16px * 0.9 */
     width: 100%;
     background: var(--surface-color);
-    padding: 20px;
+    padding: 18px 20px; /* 縦方向を90%に */
     border-radius: 20px;
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
@@ -74,10 +74,10 @@ select {
     appearance: none;
     background: rgba(15, 23, 42, 0.8);
     color: var(--primary-color);
-    font-size: 24px;
+    font-size: 24px; /* フォントは維持 */
     font-weight: 600;
     font-family: 'Outfit', sans-serif;
-    padding: 16px 20px;
+    padding: 14px 20px; /* 16px * 0.9 */
     border-radius: 12px;
     border: 1px solid var(--glass-border);
     outline: none;
@@ -106,8 +106,8 @@ select {
 .switch {
     position: relative;
     display: inline-block;
-    width: 60px;
-    height: 34px;
+    width: 54px; /* 60px * 0.9 */
+    height: 30px; /* 34px * 0.9 */
 }
 
 .switch input {
@@ -130,10 +130,10 @@ select {
 .slider:before {
     position: absolute;
     content: "";
-    height: 26px;
-    width: 26px;
+    height: 23px; /* 26px * 0.9 */
+    width: 23px; /* 26px * 0.9 */
     left: 4px;
-    bottom: 4px;
+    bottom: 3px;
     background-color: white;
     transition: .4s;
 }
@@ -147,7 +147,7 @@ input:focus + .slider {
 }
 
 input:checked + .slider:before {
-    transform: translateX(26px);
+    transform: translateX(23px); /* 54px(全体の幅) - 23px(丸の幅) - 8px(左右の余白) = 約23px */
 }
 
 .slider.round {
@@ -163,20 +163,20 @@ input:checked + .slider:before {
     display: grid;
     /* 縦並びまたは2列を想定 */
     grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 16px;
-    padding-bottom: 40px;
+    gap: 14px; /* 16px * 0.9 */
+    padding-bottom: 36px; /* 40px * 0.9 */
 }
 
 .chord-card {
     background: var(--surface-color);
     border: 1px solid var(--glass-border);
     border-radius: 20px;
-    padding: 24px 16px;
+    padding: 21px 16px; /* 24px * 0.9 */
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 8px;
+    gap: 7px; /* 8px * 0.9 */
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     transition: transform 0.2s, background 0.3s;
