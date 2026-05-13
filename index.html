@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Diatonic Chords</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#121212">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Diatonic Chords</h1>
+            <div class="controls">
+                <div class="select-wrapper">
+                    <select id="key-select" aria-label="Key Selector">
+                        <option value="C">Key: C</option>
+                        <option value="Db">Key: Db</option>
+                        <option value="D">Key: D</option>
+                        <option value="Eb">Key: Eb</option>
+                        <option value="E">Key: E</option>
+                        <option value="F">Key: F</option>
+                        <option value="Gb">Key: Gb</option>
+                        <option value="G">Key: G</option>
+                        <option value="Ab">Key: Ab</option>
+                        <option value="A">Key: A</option>
+                        <option value="Bb">Key: Bb</option>
+                        <option value="B">Key: B</option>
+                    </select>
+                </div>
+                
+                <div class="toggle-wrapper">
+                    <span class="toggle-label">Triad</span>
+                    <label class="switch">
+                        <input type="checkbox" id="chord-type-toggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="toggle-label">7th</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="chords-grid" id="chords-container">
+                <!-- Chords will be injected here by JS -->
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js').then(registration => {
+                    console.log('SW registered: ', registration);
+                }).catch(registrationError => {
+                    console.log('SW registration failed: ', registrationError);
+                });
+            });
+        }
+    </script>
+</body>
+</html>
